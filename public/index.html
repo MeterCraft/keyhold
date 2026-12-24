@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#05110c" />
+    <meta
+      name="description"
+      content="Keyhold Christmas edition — a festive local HTTPS console that opens only for a security key you physically hold."
+    />
+    <title>Keyhold · Christmas security console</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient-glow glow-one"></div>
+      <div class="ambient-glow glow-two"></div>
+      <div class="ambient-grid"></div>
+      <div class="snow">
+        <span class="snow-layer snow-1"></span>
+        <span class="snow-layer snow-2"></span>
+        <span class="snow-layer snow-3"></span>
+      </div>
+    </div>
+    <div class="light-string" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div id="app" class="app">
+      <div class="boot" role="status">
+        <div class="boot-mark" aria-hidden="true"></div>
+        <p>Opening Keyhold…</p>
+      </div>
+    </div>
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+    <noscript>
+      <div class="noscript">Keyhold needs JavaScript to talk to your security key over WebAuthn.</div>
+    </noscript>
+  </body>
+</html>

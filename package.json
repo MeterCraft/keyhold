@@ -1,0 +1,24 @@
+{
+  "name": "keyhold",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Keyhold Christmas edition — a festive local HTTPS console protected by a FIDO2 security key, with YubiKey PIV probe and mkcert TLS fallback.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup:https": "node scripts/setup-https.mjs",
+    "start": "node scripts/setup-https.mjs && node server.mjs",
+    "dev": "node scripts/setup-https.mjs && node --watch server.mjs",
+    "test:e2e": "node test/e2e.mjs"
+  },
+  "dependencies": {
+    "@simplewebauthn/browser": "^14.2.0",
+    "@simplewebauthn/server": "^14.2.1",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
