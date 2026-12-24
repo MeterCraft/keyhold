@@ -145,6 +145,7 @@ keyhold/
 │   └── e2e.mjs                 Playwright + CDP virtual authenticator
 ├── docs/
 │   └── PUSHING_TO_GIT.md       safe git workflow and secret checklist
+├── LICENSE                     MIT license
 ├── certs/                      generated, gitignored (private key, cert, metadata)
 └── data/                       generated, gitignored (account, sessions, note,
                                 audit, and local PKI in data/pki/)
@@ -361,3 +362,8 @@ Latest run: **26 checks passed** (Node 24.23.0, Chromium 159, headless virtual a
 | `Permission denied` reading cert/key | Ensure `certs/server.key` is readable by your user (`chmod 600 certs/server.key`) |
 | Snow/lights should not animate | They already stop under your OS "reduce motion" setting; the theme stays festive without motion |
 | Unsure whether it is safe to push | Read [docs/PUSHING_TO_GIT.md](docs/PUSHING_TO_GIT.md) and run the pre-push check |
+
+## License
+
+[MIT](LICENSE) © 2026 Tom (MeterCraft).
+
